@@ -6,6 +6,7 @@ export type Page = 'home' | 'games' | 'lab' | 'explore' | 'profile';
 export type Lang = 'fr' | 'en' | 'es';
 
 const externalProjects = [
+  { name: 'Fée Belette Reboot System', url: 'https://fee-belette-sable-sonore.fairy-frog-8671.chatgpt.site/#seances', description: { fr: 'Micro-séances de son, de souffle et de lumière douce.', en: 'Short sessions of sound, breathing and soft light.', es: 'Sesiones breves de sonido, respiración y luz suave.' } },
   { name: 'Creature-Sync', url: 'https://benoitlub.github.io/Creature-sync/', description: { fr: 'Écouter, analyser et comparer le vivant.', en: 'Listen to, analyse and compare living signals.', es: 'Escuchar, analizar y comparar lo vivo.' } },
   { name: 'SpecTRL', url: 'https://benoitlub.github.io/SpecTRL/', description: { fr: 'Explorer et analyser les signaux spectraux.', en: 'Explore and analyse spectral signals.', es: 'Explorar y analizar señales espectrales.' } },
   { name: 'Blacklace Dice', url: 'https://benoitlub.github.io/blacklace-dice/', description: { fr: 'Missions, personnages et défis.', en: 'Missions, characters and challenges.', es: 'Misiones, personajes y desafíos.' } },
