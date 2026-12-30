@@ -17,6 +17,8 @@ const externalProjects = [
 const books = [
   { title: 'Chroniques du Feuch', url: 'https://www.amazon.fr/dp/B0HVQ38HNN', code: 'SOL-1' },
   { title: 'La Grammaire du réel', url: 'https://www.amazon.fr/dp/B0HVQ7Z5BB', code: 'SOL-2' },
+  { title: 'Flûte et Re-Flûte !', url: 'https://www.amazon.fr/dp/B0HRVW1KS1', code: 'SOL-3' },
+  { title: 'Carrément !', url: 'https://www.amazon.fr/dp/B0HWYRV9C6', code: 'SOL-4' },
 ] as const;
 const booksHeading = { fr: 'Les romans de Benoît Lubert', en: 'Novels by Benoît Lubert', es: 'Novelas de Benoît Lubert' };
 
